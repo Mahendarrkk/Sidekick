@@ -5,9 +5,9 @@
 Sidekick accepts a natural-language request, decomposes it into tool calls (shell, filesystem, application launch, web, GUI input), executes them under a tiered approval policy, and reports only what its tools verified.
 
 > **Disclosure:** developed with AI assistance as a learning project. The code was studied and reviewed, but it is experimental software and has not been independently audited.
-![Sidekick interface](Sidekick.png)
----
 
+---
+![Sidekick interface](Sidekick.png)
 
 
 
