@@ -128,6 +128,13 @@ sudo apt install libreoffice-writer      # optional, for documents
    `python3 -m venv --system-site-packages ~/sidekick/venv`
 3. Verify the setup: `~/sidekick/venv/bin/python ~/sidekick/selftest.py` (add `--api` to test the Gemini connection).
 
+## Quick start
+
+1. Click the green **Code** button, then **Download ZIP**, and unzip it.
+2. Open a terminal in the folder (right-click in the folder, then **Open in Terminal**).
+3. Run: `bash install.sh`
+4. Start Sidekick: `bash run.sh`
+
 **Run and stop**
 
 ```
