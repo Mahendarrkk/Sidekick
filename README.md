@@ -6,7 +6,9 @@ Sidekick accepts a natural-language request, decomposes it into tool calls (shel
 
 > **Disclosure:** developed with AI assistance as a learning project. The code was studied and reviewed, but it is experimental software and has not been independently audited.
 
----/home/mahendar/Pictures/Screenshots/Sidekick.png
+---
+
+/home/mahendar/Pictures/Screenshots/Sidekick.png
 
 
 ## 1. Summary
