@@ -4,7 +4,7 @@
 
 Sidekick accepts a natural-language request, decomposes it into tool calls (shell, filesystem, application launch, web, GUI input), executes them under a tiered approval policy, and reports only what its tools verified.
 
-> **Disclosure:** developed by a first-year CS student with AI assistance as a learning project. The code was studied and reviewed, but it is experimental software and has not been independently audited.
+> **Disclosure:** developed with AI assistance as a learning project. The code was studied and reviewed, but it is experimental software and has not been independently audited.
 
 ---
 
@@ -165,12 +165,12 @@ sudo apt install libreoffice-writer      # optional, for documents
 
 ## 9. Lessons learned
 
-- An agent is a loop: decide, act, observe, repeat. Most of the engineering effort lies in the observe step.
-- Tools must report what actually happened; a model cannot be more honest than the results it is given.
-- Granting an AI control of a computer requires layered safeguards, and pattern-based safeguards alone are insufficient.
+- An agent is a loop hence decide, act, observe, repeat. Most of the engineering effort lies in the observe step.
+- Tools must report what actually happened without false claims, a model cannot be more honest than the results it is given.
+- Granting an AI control of a computer requires layered safeguards and pattern based safeguards alone are insufficient.
 
 ---
 
 ## 10. License
 
-MIT. See `LICENSE`.
+MIT
